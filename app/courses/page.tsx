@@ -89,12 +89,20 @@ By emphasizing practical applications, structured learning, and interactive prob
           
           {/* Button Component */}
           <div className="flex justify-end mt-4">
-          <button className="relative inline-flex h-12 overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
-        <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#E2CBFF_0%,#393BB2_50%,#E2CBFF_100%)]" />
-        <span className="inline-flex h-full w-full cursor-pointer items-center justify-center rounded-full bg-slate-950 px-3 py-1 text-sm font-medium text-white backdrop-blur-3xl">
-        View Syllabus
-        </span>
-      </button>
+
+            <Link 
+                href=" https://docs.google.com/document/d/1ML_E_zcfBQkVC4bwuGwJmYSM5TATminr_CIOdoYtwD0/edit?usp=sharing " 
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <button className="relative inline-flex h-12 overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
+                  <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#E2CBFF_0%,#393BB2_50%,#E2CBFF_100%)]" />
+                  <span className="inline-flex h-full w-full cursor-pointer items-center justify-center rounded-full bg-slate-950 px-3 py-1 text-sm font-medium text-white backdrop-blur-3xl">
+                    View Syllabus
+                  </span>
+                </button>
+              </Link>
+          
           </div>
           
           {/* Image Component */}
@@ -135,13 +143,21 @@ Students start programming with block-based tools like Snap! or Scratch, offerin
 Hands-on projects play a central role in the course, allowing students to design animations, develop games, and explore real-world applications. These activities not only reinforce technical skills but also encourage creativity, teamwork, and independent thinking. By moving from visual to text-based programming, students experience a gradual, supportive progression, building confidence and competence. The course aims to inspire curiosity about technology, foster a passion for computer science, and prepare students for future academic and professional opportunities in a digital-first world.</p></div>
          
           {/* Button Component */}
-          <div className="flex justify-end mt-4">
-          <button className="relative inline-flex h-12 overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
-        <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#E2CBFF_0%,#393BB2_50%,#E2CBFF_100%)]" />
-        <span className="inline-flex h-full w-full cursor-pointer items-center justify-center rounded-full bg-slate-950 px-3 py-1 text-sm font-medium text-white backdrop-blur-3xl">
-        View Syllabus
-        </span>
-      </button>
+            <div className="flex justify-end mt-4">
+
+            <Link 
+                href=" https://drive.google.com/file/d/100OKEU_aQiba9cicDs2IUSz8fH3zvywZ/view?usp=sharing " 
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <button className="relative inline-flex h-12 overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
+                  <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#E2CBFF_0%,#393BB2_50%,#E2CBFF_100%)]" />
+                  <span className="inline-flex h-full w-full cursor-pointer items-center justify-center rounded-full bg-slate-950 px-3 py-1 text-sm font-medium text-white backdrop-blur-3xl">
+                    View Syllabus
+                  </span>
+                </button>
+              </Link>
+          
           </div>
           
           {/* Image Component */}
