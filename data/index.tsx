@@ -168,7 +168,7 @@ export const navItems = [
     {
       id: 4,
       name: "stream",
-      img: "/s.svg",
+      img: "/stream.svg",
       nameImg: "/streamName.svg",
     },
     {
