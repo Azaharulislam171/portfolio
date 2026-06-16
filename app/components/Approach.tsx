@@ -1,7 +1,14 @@
 'use client'
 import React from 'react'
 import { AnimatePresence, motion } from "framer-motion";
-import { CanvasRevealEffect } from './ui/canvas-reveal-effect';
+import dynamic from "next/dynamic";
+
+// WebGL/three.js must not be server-rendered: @react-three/fiber touches React
+// internals at import time that aren't available during SSR. Load it client-only.
+const CanvasRevealEffect = dynamic(
+  () => import('./ui/canvas-reveal-effect').then((m) => m.CanvasRevealEffect),
+  { ssr: false }
+);
 
 export const Icon = ({ className, ...rest }: any) => {
     return (
