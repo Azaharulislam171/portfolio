@@ -67,3 +67,44 @@
     font-family: var(--font-notable); /* Apply Audiowide font to elements with this class */
   }
 }
+
+/* ── AI Grocery story page: decorative grid + floating orbs ── */
+.story-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+}
+
+.dark .story-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+.story-orb {
+  animation: story-float 14s ease-in-out infinite;
+}
+
+.story-orb--alt {
+  animation-duration: 18s;
+  animation-direction: reverse;
+}
+
+@keyframes story-float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-28px) scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-orb {
+    animation: none;
+  }
+}

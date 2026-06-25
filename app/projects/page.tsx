@@ -10,11 +10,11 @@ const Page = () => { // Renamed from 'page' to 'Page'
   return (
     <>
       <MainNavbar />
-      <div className="flex h-screen">
-        <div className="col-span-1">
+      <div className="flex min-h-screen">
+        <div className="shrink-0">
           <Sidebar setCategory={setCategory} />
         </div>
-        <div className="col-span-4 h-screen overflow-auto m-4">
+        <div className="flex-1 min-w-0 overflow-y-auto p-4 sm:p-6">
           <ProjectCards category={category} />
         </div>
       </div>
