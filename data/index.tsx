@@ -111,6 +111,16 @@ export const navItems = [
       link: "https://codehs.com/sandbox/aislam2024/tech-pos-copy2-final",
       caseLink:"/projects/POS_CodeHS",
     },
+    {
+      id: 5,
+      title: "AI Grocery",
+      category:"web",
+      des: "AI-powered grocery shopping assistant that helps users find products and manage their shopping lists efficiently.",
+      img: "/aigrocerybd.png",
+      iconLists: ["/next.svg", "/tail.svg", "/ts.svg"],
+      link: "https://www.agrocerybd.com/",
+      caseLink:"/projects/Ai_grocery",
+    },
   ];
   
   export const testimonials = [

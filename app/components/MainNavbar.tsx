@@ -1,11 +1,22 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ModeToggle } from './ModeToggle';
 import { IconFile, IconMessage, IconUser, IconComponents, IconHome } from '@tabler/icons-react';
 
 export const MainNavbar = () => {
   return (
-    <div className="flex justify-center mb-1 w-full bg-inherit shadow-md dark:shadow-indigo-400/40 z-100">
+    <div className="flex px-4 py-2 justify-between mb-1 w-full bg-inherit shadow-md dark:shadow-indigo-400/40 z-100">
+      <div className=" flex items-end justify-end space-x-2 text-inherit">
+        <Image
+          src="/logo_ai.png"
+          alt="Logo"
+          width={72}
+          height={72}
+          className="rounded-sm "
+        />
+      
+      </div>
       <div className="p-1 m-1 text-inherit flex items-center space-x-4">     
         <Link href="/">
           <div className="flex flex-col items-center sm:flex-row sm:space-x-1">
